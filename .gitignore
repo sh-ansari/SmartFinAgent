@@ -1,0 +1,35 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# Maven / Java build outputs
+**/target/
+*.jar
+*.war
+*.ear
+*.class
+hs_err_pid*
+
+# Node / Frontend build outputs
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/*.tsbuildinfo
+coverage/
+
+# IDE & editor files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
